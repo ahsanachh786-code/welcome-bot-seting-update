@@ -19,7 +19,7 @@ RULES_CHANNEL_ID = int(os.getenv("RULES_CHANNEL_ID"))
 # =========================================
 # GIF / BANNER
 # =========================================
-WELCOME_MEDIA = "https://imagetourl.cloud/izh34c9t.gif"
+WELCOME_MEDIA = "https://imagetourl.cloud/oize9vw6.gif"
 
 # =========================================
 # BOT SETUP
